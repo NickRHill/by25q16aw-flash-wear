@@ -1,0 +1,1921 @@
+role,kind,slot,check,cycles,hours,temp_c,measure,us,bits,of
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,160,12,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,170,118,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,180,430,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,190,895,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,200,1279,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,210,1604,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,225,1848,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,240,1976,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,260,2019,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,300,2032,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,350,2032,2032
+0,control,5,0,0,0.0061,19.2,hidden erase: bits at 1,430,2032,2032
+0,control,5,0,0,0.0061,19.2,write-back: bits at 1,515,2032,2032
+0,control,5,0,0,0.0061,19.2,write-back: bits at 1,525,1663,2032
+0,control,5,0,0,0.0061,19.2,write-back: bits at 1,535,2,2032
+0,control,5,0,0,0.0061,19.2,write-back: bits at 1,550,0,2032
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,440,7,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,455,180,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,470,760,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,485,1361,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,500,1732,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,520,1975,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,540,2028,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,570,2048,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,620,2048,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,700,2048,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,900,2048,2048
+0,control,5,0,0,0.0061,19.2,erase command: bits at 1,1500,2048,2048
+0,control,5,0,0,0.0061,19.2,overwrite AA by 55: wrong,,0,2048
+0,control,5,0,0,0.0061,19.2,overwrite 55 by AA: wrong,,0,2048
+0,control,5,0,0,0.0061,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,0,0,0.0061,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,160,3,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,170,73,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,180,318,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,190,802,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,200,1203,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,210,1522,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,225,1844,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,240,1962,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,260,2020,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,300,2032,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,350,2032,2032
+0,control,5,1,0,0.0425,20.6,hidden erase: bits at 1,430,2032,2032
+0,control,5,1,0,0.0425,20.6,write-back: bits at 1,515,2032,2032
+0,control,5,1,0,0.0425,20.6,write-back: bits at 1,525,1366,2032
+0,control,5,1,0,0.0425,20.6,write-back: bits at 1,535,1,2032
+0,control,5,1,0,0.0425,20.6,write-back: bits at 1,550,0,2032
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,440,5,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,455,180,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,470,732,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,485,1336,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,500,1734,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,520,1961,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,540,2027,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,570,2048,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,620,2048,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,700,2048,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,900,2048,2048
+0,control,5,1,0,0.0425,20.6,erase command: bits at 1,1500,2048,2048
+0,control,5,1,0,0.0425,20.6,overwrite AA by 55: wrong,,0,2048
+0,control,5,1,0,0.0425,20.6,overwrite 55 by AA: wrong,,0,2048
+0,control,5,1,0,0.0425,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,1,0,0.0425,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,160,8,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,170,65,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,180,339,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,190,747,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,200,1189,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,210,1534,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,225,1820,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,240,1964,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,260,2017,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,300,2032,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,350,2032,2032
+0,control,5,2,0,0.0967,16.8,hidden erase: bits at 1,430,2032,2032
+0,control,5,2,0,0.0967,16.8,write-back: bits at 1,515,2032,2032
+0,control,5,2,0,0.0967,16.8,write-back: bits at 1,525,1150,2032
+0,control,5,2,0,0.0967,16.8,write-back: bits at 1,535,0,2032
+0,control,5,2,0,0.0967,16.8,write-back: bits at 1,550,0,2032
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,440,5,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,455,172,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,470,748,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,485,1332,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,500,1721,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,520,1959,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,540,2028,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,570,2047,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,620,2048,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,700,2048,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,900,2048,2048
+0,control,5,2,0,0.0967,16.8,erase command: bits at 1,1500,2048,2048
+0,control,5,2,0,0.0967,16.8,overwrite AA by 55: wrong,,0,2048
+0,control,5,2,0,0.0967,16.8,overwrite 55 by AA: wrong,,0,2048
+0,control,5,2,0,0.0967,16.8,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,2,0,0.0967,16.8,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,160,4,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,170,79,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,180,331,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,190,761,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,200,1200,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,210,1525,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,225,1830,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,240,1958,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,260,2017,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,300,2032,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,350,2032,2032
+0,control,5,3,0,0.2906,15.9,hidden erase: bits at 1,430,2032,2032
+0,control,5,3,0,0.2906,15.9,write-back: bits at 1,515,2032,2032
+0,control,5,3,0,0.2906,15.9,write-back: bits at 1,525,951,2032
+0,control,5,3,0,0.2906,15.9,write-back: bits at 1,535,0,2032
+0,control,5,3,0,0.2906,15.9,write-back: bits at 1,550,0,2032
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,440,10,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,455,177,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,470,766,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,485,1306,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,500,1720,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,520,1951,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,540,2022,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,570,2048,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,620,2048,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,700,2048,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,900,2048,2048
+0,control,5,3,0,0.2906,15.9,erase command: bits at 1,1500,2048,2048
+0,control,5,3,0,0.2906,15.9,overwrite AA by 55: wrong,,0,2048
+0,control,5,3,0,0.2906,15.9,overwrite 55 by AA: wrong,,0,2048
+0,control,5,3,0,0.2906,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,3,0,0.2906,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,160,5,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,170,68,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,180,322,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,190,764,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,200,1162,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,210,1526,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,225,1813,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,240,1954,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,260,2010,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,300,2031,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,350,2032,2032
+0,control,5,4,0,0.6672,15.4,hidden erase: bits at 1,430,2032,2032
+0,control,5,4,0,0.6672,15.4,write-back: bits at 1,515,2032,2032
+0,control,5,4,0,0.6672,15.4,write-back: bits at 1,525,1442,2032
+0,control,5,4,0,0.6672,15.4,write-back: bits at 1,535,1,2032
+0,control,5,4,0,0.6672,15.4,write-back: bits at 1,550,0,2032
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,440,6,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,455,189,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,470,712,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,485,1346,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,500,1718,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,520,1960,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,540,2026,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,570,2047,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,620,2048,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,700,2048,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,900,2048,2048
+0,control,5,4,0,0.6672,15.4,erase command: bits at 1,1500,2048,2048
+0,control,5,4,0,0.6672,15.4,overwrite AA by 55: wrong,,0,2048
+0,control,5,4,0,0.6672,15.4,overwrite 55 by AA: wrong,,0,2048
+0,control,5,4,0,0.6672,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,4,0,0.6672,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,160,4,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,170,71,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,180,311,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,190,717,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,200,1168,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,210,1516,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,225,1839,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,240,1959,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,260,2020,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,300,2032,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,350,2032,2032
+0,control,5,5,0,1.9831,15.4,hidden erase: bits at 1,430,2032,2032
+0,control,5,5,0,1.9831,15.4,write-back: bits at 1,515,2032,2032
+0,control,5,5,0,1.9831,15.4,write-back: bits at 1,525,1295,2032
+0,control,5,5,0,1.9831,15.4,write-back: bits at 1,535,0,2032
+0,control,5,5,0,1.9831,15.4,write-back: bits at 1,550,0,2032
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,440,9,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,455,163,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,470,722,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,485,1290,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,500,1746,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,520,1943,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,540,2030,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,570,2047,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,620,2048,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,700,2048,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,900,2048,2048
+0,control,5,5,0,1.9831,15.4,erase command: bits at 1,1500,2048,2048
+0,control,5,5,0,1.9831,15.4,overwrite AA by 55: wrong,,0,2048
+0,control,5,5,0,1.9831,15.4,overwrite 55 by AA: wrong,,0,2048
+0,control,5,5,0,1.9831,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,5,0,1.9831,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,160,6,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,170,71,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,180,356,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,190,758,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,200,1217,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,210,1523,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,225,1831,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,240,1947,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,260,2023,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,300,2032,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,350,2032,2032
+0,control,5,6,0,4.1581,15.9,hidden erase: bits at 1,430,2032,2032
+0,control,5,6,0,4.1581,15.9,write-back: bits at 1,515,2032,2032
+0,control,5,6,0,4.1581,15.9,write-back: bits at 1,525,1090,2032
+0,control,5,6,0,4.1581,15.9,write-back: bits at 1,535,0,2032
+0,control,5,6,0,4.1581,15.9,write-back: bits at 1,550,0,2032
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,440,5,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,455,164,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,470,764,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,485,1370,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,500,1714,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,520,1945,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,540,2023,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,570,2047,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,620,2048,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,700,2048,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,900,2048,2048
+0,control,5,6,0,4.1581,15.9,erase command: bits at 1,1500,2048,2048
+0,control,5,6,0,4.1581,15.9,overwrite AA by 55: wrong,,0,2048
+0,control,5,6,0,4.1581,15.9,overwrite 55 by AA: wrong,,0,2048
+0,control,5,6,0,4.1581,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,6,0,4.1581,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,160,4,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,170,68,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,180,301,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,190,759,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,200,1193,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,210,1508,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,225,1800,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,240,1960,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,260,2016,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,300,2032,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,350,2032,2032
+0,control,5,7,0,11.6819,15.4,hidden erase: bits at 1,430,2032,2032
+0,control,5,7,0,11.6819,15.4,write-back: bits at 1,515,2032,2032
+0,control,5,7,0,11.6819,15.4,write-back: bits at 1,525,1463,2032
+0,control,5,7,0,11.6819,15.4,write-back: bits at 1,535,0,2032
+0,control,5,7,0,11.6819,15.4,write-back: bits at 1,550,0,2032
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,440,9,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,455,173,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,470,741,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,485,1317,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,500,1734,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,520,1955,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,540,2025,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,570,2047,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,620,2048,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,700,2048,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,900,2048,2048
+0,control,5,7,0,11.6819,15.4,erase command: bits at 1,1500,2048,2048
+0,control,5,7,0,11.6819,15.4,overwrite AA by 55: wrong,,0,2048
+0,control,5,7,0,11.6819,15.4,overwrite 55 by AA: wrong,,0,2048
+0,control,5,7,0,11.6819,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+0,control,5,7,0,11.6819,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,160,11,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,170,62,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,180,270,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,190,602,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,200,1046,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,210,1419,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,225,1743,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,240,1924,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,260,2011,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,300,2028,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,350,2032,2032
+2,control,31,0,0,0.0064,19.2,hidden erase: bits at 1,430,2032,2032
+2,control,31,0,0,0.0064,19.2,write-back: bits at 1,515,2032,2032
+2,control,31,0,0,0.0064,19.2,write-back: bits at 1,525,1241,2032
+2,control,31,0,0,0.0064,19.2,write-back: bits at 1,535,0,2032
+2,control,31,0,0,0.0064,19.2,write-back: bits at 1,550,0,2032
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,440,5,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,455,109,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,470,545,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,485,1136,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,500,1608,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,520,1924,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,540,2016,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,570,2043,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,620,2048,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,700,2048,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,900,2048,2048
+2,control,31,0,0,0.0064,19.2,erase command: bits at 1,1500,2048,2048
+2,control,31,0,0,0.0064,19.2,overwrite AA by 55: wrong,,0,2048
+2,control,31,0,0,0.0064,19.2,overwrite 55 by AA: wrong,,0,2048
+2,control,31,0,0,0.0064,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,0,0,0.0064,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,160,7,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,170,58,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,180,225,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,190,536,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,200,1004,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,210,1347,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,225,1728,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,240,1927,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,260,2005,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,300,2029,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,350,2032,2032
+2,control,31,1,0,0.0428,20.6,hidden erase: bits at 1,430,2032,2032
+2,control,31,1,0,0.0428,20.6,write-back: bits at 1,515,2032,2032
+2,control,31,1,0,0.0428,20.6,write-back: bits at 1,525,1446,2032
+2,control,31,1,0,0.0428,20.6,write-back: bits at 1,535,0,2032
+2,control,31,1,0,0.0428,20.6,write-back: bits at 1,550,0,2032
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,440,6,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,455,97,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,470,539,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,485,1108,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,500,1577,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,520,1880,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,540,2007,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,570,2045,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,620,2048,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,700,2048,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,900,2048,2048
+2,control,31,1,0,0.0428,20.6,erase command: bits at 1,1500,2048,2048
+2,control,31,1,0,0.0428,20.6,overwrite AA by 55: wrong,,0,2048
+2,control,31,1,0,0.0428,20.6,overwrite 55 by AA: wrong,,0,2048
+2,control,31,1,0,0.0428,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,1,0,0.0428,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,160,3,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,170,50,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,180,228,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,190,533,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,200,939,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,210,1322,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,225,1698,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,240,1899,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,260,1998,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,300,2028,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,350,2032,2032
+2,control,31,2,0,0.0969,16.8,hidden erase: bits at 1,430,2032,2032
+2,control,31,2,0,0.0969,16.8,write-back: bits at 1,515,2032,2032
+2,control,31,2,0,0.0969,16.8,write-back: bits at 1,525,1213,2032
+2,control,31,2,0,0.0969,16.8,write-back: bits at 1,535,0,2032
+2,control,31,2,0,0.0969,16.8,write-back: bits at 1,550,0,2032
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,440,3,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,455,100,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,470,522,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,485,1099,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,500,1550,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,520,1899,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,540,2004,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,570,2041,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,620,2048,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,700,2048,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,900,2048,2048
+2,control,31,2,0,0.0969,16.8,erase command: bits at 1,1500,2048,2048
+2,control,31,2,0,0.0969,16.8,overwrite AA by 55: wrong,,0,2048
+2,control,31,2,0,0.0969,16.8,overwrite 55 by AA: wrong,,0,2048
+2,control,31,2,0,0.0969,16.8,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,2,0,0.0969,16.8,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,160,10,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,170,59,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,180,223,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,190,522,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,200,970,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,210,1305,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,225,1697,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,240,1900,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,260,1993,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,300,2031,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,350,2032,2032
+2,control,31,3,0,0.2908,15.9,hidden erase: bits at 1,430,2032,2032
+2,control,31,3,0,0.2908,15.9,write-back: bits at 1,515,2032,2032
+2,control,31,3,0,0.2908,15.9,write-back: bits at 1,525,1064,2032
+2,control,31,3,0,0.2908,15.9,write-back: bits at 1,535,0,2032
+2,control,31,3,0,0.2908,15.9,write-back: bits at 1,550,0,2032
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,440,3,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,455,103,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,470,486,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,485,1063,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,500,1584,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,520,1876,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,540,2006,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,570,2044,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,620,2048,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,700,2048,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,900,2048,2048
+2,control,31,3,0,0.2908,15.9,erase command: bits at 1,1500,2048,2048
+2,control,31,3,0,0.2908,15.9,overwrite AA by 55: wrong,,0,2048
+2,control,31,3,0,0.2908,15.9,overwrite 55 by AA: wrong,,0,2048
+2,control,31,3,0,0.2908,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,3,0,0.2908,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,160,4,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,170,68,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,180,221,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,190,515,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,200,924,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,210,1326,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,225,1714,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,240,1898,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,260,2004,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,300,2027,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,350,2032,2032
+2,control,31,4,0,0.6675,15.4,hidden erase: bits at 1,430,2032,2032
+2,control,31,4,0,0.6675,15.4,write-back: bits at 1,515,2032,2032
+2,control,31,4,0,0.6675,15.4,write-back: bits at 1,525,994,2032
+2,control,31,4,0,0.6675,15.4,write-back: bits at 1,535,0,2032
+2,control,31,4,0,0.6675,15.4,write-back: bits at 1,550,0,2032
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,440,5,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,455,93,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,470,502,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,485,1097,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,500,1554,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,520,1892,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,540,2008,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,570,2043,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,620,2047,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,700,2048,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,900,2048,2048
+2,control,31,4,0,0.6675,15.4,erase command: bits at 1,1500,2048,2048
+2,control,31,4,0,0.6675,15.4,overwrite AA by 55: wrong,,0,2048
+2,control,31,4,0,0.6675,15.4,overwrite 55 by AA: wrong,,0,2048
+2,control,31,4,0,0.6675,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,4,0,0.6675,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,160,6,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,170,43,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,180,211,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,190,472,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,200,900,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,210,1286,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,225,1697,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,240,1897,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,260,2001,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,300,2028,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,350,2032,2032
+2,control,31,5,0,1.9833,15.4,hidden erase: bits at 1,430,2032,2032
+2,control,31,5,0,1.9833,15.4,write-back: bits at 1,515,2032,2032
+2,control,31,5,0,1.9833,15.4,write-back: bits at 1,525,1154,2032
+2,control,31,5,0,1.9833,15.4,write-back: bits at 1,535,0,2032
+2,control,31,5,0,1.9833,15.4,write-back: bits at 1,550,0,2032
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,440,5,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,455,98,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,470,486,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,485,1101,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,500,1554,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,520,1887,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,540,2003,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,570,2044,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,620,2048,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,700,2048,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,900,2048,2048
+2,control,31,5,0,1.9833,15.4,erase command: bits at 1,1500,2048,2048
+2,control,31,5,0,1.9833,15.4,overwrite AA by 55: wrong,,0,2048
+2,control,31,5,0,1.9833,15.4,overwrite 55 by AA: wrong,,1,2048
+2,control,31,5,0,1.9833,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,5,0,1.9833,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,160,8,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,170,49,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,180,207,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,190,570,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,200,904,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,210,1315,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,225,1709,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,240,1899,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,260,1997,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,300,2030,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,350,2032,2032
+2,control,31,6,0,4.1583,15.4,hidden erase: bits at 1,430,2032,2032
+2,control,31,6,0,4.1583,15.4,write-back: bits at 1,515,2032,2032
+2,control,31,6,0,4.1583,15.4,write-back: bits at 1,525,857,2032
+2,control,31,6,0,4.1583,15.4,write-back: bits at 1,535,0,2032
+2,control,31,6,0,4.1583,15.4,write-back: bits at 1,550,0,2032
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,440,7,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,455,110,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,470,504,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,485,1020,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,500,1535,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,520,1873,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,540,1995,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,570,2045,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,620,2048,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,700,2048,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,900,2048,2048
+2,control,31,6,0,4.1583,15.4,erase command: bits at 1,1500,2048,2048
+2,control,31,6,0,4.1583,15.4,overwrite AA by 55: wrong,,0,2048
+2,control,31,6,0,4.1583,15.4,overwrite 55 by AA: wrong,,0,2048
+2,control,31,6,0,4.1583,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,6,0,4.1583,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,160,4,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,170,50,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,180,202,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,190,506,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,200,929,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,210,1295,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,225,1710,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,240,1898,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,260,1995,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,300,2031,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,350,2032,2032
+2,control,31,7,0,11.6822,15.4,hidden erase: bits at 1,430,2032,2032
+2,control,31,7,0,11.6822,15.4,write-back: bits at 1,515,2032,2032
+2,control,31,7,0,11.6822,15.4,write-back: bits at 1,525,822,2032
+2,control,31,7,0,11.6822,15.4,write-back: bits at 1,535,0,2032
+2,control,31,7,0,11.6822,15.4,write-back: bits at 1,550,0,2032
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,440,3,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,455,92,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,470,474,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,485,1085,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,500,1549,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,520,1896,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,540,1989,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,570,2037,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,620,2048,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,700,2048,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,900,2048,2048
+2,control,31,7,0,11.6822,15.4,erase command: bits at 1,1500,2048,2048
+2,control,31,7,0,11.6822,15.4,overwrite AA by 55: wrong,,0,2048
+2,control,31,7,0,11.6822,15.4,overwrite 55 by AA: wrong,,0,2048
+2,control,31,7,0,11.6822,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+2,control,31,7,0,11.6822,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,160,21,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,170,132,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,180,540,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,190,945,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,200,1380,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,210,1652,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,225,1910,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,240,1990,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,260,2025,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,300,2032,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,350,2032,2032
+4,conv,25,0,0,0.0036,18.7,hidden erase: bits at 1,430,2032,2032
+4,conv,25,0,0,0.0036,18.7,write-back: bits at 1,515,2032,2032
+4,conv,25,0,0,0.0036,18.7,write-back: bits at 1,525,1676,2032
+4,conv,25,0,0,0.0036,18.7,write-back: bits at 1,535,0,2032
+4,conv,25,0,0,0.0036,18.7,write-back: bits at 1,550,0,2032
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,440,11,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,455,223,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,470,816,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,485,1497,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,500,1813,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,520,1976,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,540,2034,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,570,2046,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,620,2048,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,700,2048,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,900,2048,2048
+4,conv,25,0,0,0.0036,18.7,erase command: bits at 1,1500,2048,2048
+4,conv,25,0,0,0.0036,18.7,overwrite AA by 55: wrong,,0,2048
+4,conv,25,0,0,0.0036,18.7,overwrite 55 by AA: wrong,,0,2048
+4,conv,25,0,0,0.0036,18.7,after overwriting: wrong in 500 slow reads,,0,2048
+4,conv,25,0,0,0.0036,18.7,after erase and write: wrong in 500 slow reads,,0,2048
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,160,5,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,170,75,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,180,320,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,190,800,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,200,1241,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,210,1525,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,225,1845,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,240,1970,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,260,2021,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,300,2032,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,350,2032,2032
+4,conv,25,1,1000,0.0411,20.6,hidden erase: bits at 1,430,2032,2032
+4,conv,25,1,1000,0.0411,20.6,write-back: bits at 1,515,2032,2032
+4,conv,25,1,1000,0.0411,20.6,write-back: bits at 1,525,1599,2032
+4,conv,25,1,1000,0.0411,20.6,write-back: bits at 1,535,0,2032
+4,conv,25,1,1000,0.0411,20.6,write-back: bits at 1,550,0,2032
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,440,9,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,455,175,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,470,719,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,485,1359,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,500,1750,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,520,1980,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,540,2032,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,570,2046,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,620,2048,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,700,2048,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,900,2048,2048
+4,conv,25,1,1000,0.0411,20.6,erase command: bits at 1,1500,2048,2048
+4,conv,25,1,1000,0.0411,20.6,overwrite AA by 55: wrong,,0,2048
+4,conv,25,1,1000,0.0411,20.6,overwrite 55 by AA: wrong,,0,2048
+4,conv,25,1,1000,0.0411,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+4,conv,25,1,1000,0.0411,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,160,6,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,170,89,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,180,394,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,190,810,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,200,1205,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,210,1566,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,225,1855,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,240,1967,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,260,2016,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,300,2032,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,350,2032,2032
+6,conv,19,0,0,0.0039,19.2,hidden erase: bits at 1,430,2032,2032
+6,conv,19,0,0,0.0039,19.2,write-back: bits at 1,515,2032,2032
+6,conv,19,0,0,0.0039,19.2,write-back: bits at 1,525,1696,2032
+6,conv,19,0,0,0.0039,19.2,write-back: bits at 1,535,0,2032
+6,conv,19,0,0,0.0039,19.2,write-back: bits at 1,550,0,2032
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,440,3,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,455,191,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,470,730,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,485,1342,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,500,1744,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,520,1955,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,540,2030,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,570,2046,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,620,2048,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,700,2048,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,900,2048,2048
+6,conv,19,0,0,0.0039,19.2,erase command: bits at 1,1500,2048,2048
+6,conv,19,0,0,0.0039,19.2,overwrite AA by 55: wrong,,0,2048
+6,conv,19,0,0,0.0039,19.2,overwrite 55 by AA: wrong,,0,2048
+6,conv,19,0,0,0.0039,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+6,conv,19,0,0,0.0039,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,160,0,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,170,39,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,180,187,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,190,529,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,200,990,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,210,1361,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,225,1714,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,240,1914,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,260,2009,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,300,2030,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,350,2032,2032
+6,conv,19,1,10000,0.2897,15.9,hidden erase: bits at 1,430,2032,2032
+6,conv,19,1,10000,0.2897,15.9,write-back: bits at 1,515,2032,2032
+6,conv,19,1,10000,0.2897,15.9,write-back: bits at 1,525,1015,2032
+6,conv,19,1,10000,0.2897,15.9,write-back: bits at 1,535,0,2032
+6,conv,19,1,10000,0.2897,15.9,write-back: bits at 1,550,0,2032
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,440,2,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,455,98,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,470,569,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,485,1165,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,500,1593,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,520,1903,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,540,2014,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,570,2042,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,620,2048,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,700,2048,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,900,2048,2048
+6,conv,19,1,10000,0.2897,15.9,erase command: bits at 1,1500,2048,2048
+6,conv,19,1,10000,0.2897,15.9,overwrite AA by 55: wrong,,0,2048
+6,conv,19,1,10000,0.2897,15.9,overwrite 55 by AA: wrong,,0,2048
+6,conv,19,1,10000,0.2897,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+6,conv,19,1,10000,0.2897,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,160,14,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,170,159,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,180,475,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,190,931,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,200,1345,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,210,1648,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,225,1887,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,240,1984,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,260,2027,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,300,2031,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,350,2032,2032
+8,conv,13,0,0,0.0042,19.2,hidden erase: bits at 1,430,2032,2032
+8,conv,13,0,0,0.0042,19.2,write-back: bits at 1,515,2032,2032
+8,conv,13,0,0,0.0042,19.2,write-back: bits at 1,525,1352,2032
+8,conv,13,0,0,0.0042,19.2,write-back: bits at 1,535,0,2032
+8,conv,13,0,0,0.0042,19.2,write-back: bits at 1,550,0,2032
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,440,13,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,455,190,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,470,853,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,485,1432,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,500,1792,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,520,1976,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,540,2037,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,570,2045,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,620,2048,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,700,2048,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,900,2048,2048
+8,conv,13,0,0,0.0042,19.2,erase command: bits at 1,1500,2048,2048
+8,conv,13,0,0,0.0042,19.2,overwrite AA by 55: wrong,,0,2048
+8,conv,13,0,0,0.0042,19.2,overwrite 55 by AA: wrong,,0,2048
+8,conv,13,0,0,0.0042,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+8,conv,13,0,0,0.0042,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,160,1,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,170,42,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,180,189,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,190,470,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,200,882,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,210,1289,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,225,1700,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,240,1900,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,260,1999,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,300,2027,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,350,2032,2032
+8,conv,13,1,100000,1.9822,15.4,hidden erase: bits at 1,430,2032,2032
+8,conv,13,1,100000,1.9822,15.4,write-back: bits at 1,515,2031,2032
+8,conv,13,1,100000,1.9822,15.4,write-back: bits at 1,525,1029,2032
+8,conv,13,1,100000,1.9822,15.4,write-back: bits at 1,535,0,2032
+8,conv,13,1,100000,1.9822,15.4,write-back: bits at 1,550,0,2032
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,440,1,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,455,103,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,470,473,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,485,1100,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,500,1572,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,520,1886,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,540,2004,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,570,2042,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,620,2048,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,700,2048,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,900,2048,2048
+8,conv,13,1,100000,1.9822,15.4,erase command: bits at 1,1500,2048,2048
+8,conv,13,1,100000,1.9822,15.4,overwrite AA by 55: wrong,,0,2048
+8,conv,13,1,100000,1.9822,15.4,overwrite 55 by AA: wrong,,0,2048
+8,conv,13,1,100000,1.9822,15.4,after overwriting: wrong in 500 slow reads,,1,2048
+8,conv,13,1,100000,1.9822,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,160,8,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,170,89,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,180,356,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,190,796,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,200,1263,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,210,1528,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,225,1817,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,240,1953,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,260,2019,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,300,2032,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,350,2032,2032
+10,conv,7,0,0,0.0042,19.2,hidden erase: bits at 1,430,2032,2032
+10,conv,7,0,0,0.0042,19.2,write-back: bits at 1,515,2032,2032
+10,conv,7,0,0,0.0042,19.2,write-back: bits at 1,525,1508,2032
+10,conv,7,0,0,0.0042,19.2,write-back: bits at 1,535,0,2032
+10,conv,7,0,0,0.0042,19.2,write-back: bits at 1,550,0,2032
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,440,5,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,455,138,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,470,700,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,485,1313,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,500,1724,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,520,1942,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,540,2016,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,570,2046,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,620,2048,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,700,2048,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,900,2048,2048
+10,conv,7,0,0,0.0042,19.2,erase command: bits at 1,1500,2048,2048
+10,conv,7,0,0,0.0042,19.2,overwrite AA by 55: wrong,,0,2048
+10,conv,7,0,0,0.0042,19.2,overwrite 55 by AA: wrong,,0,2048
+10,conv,7,0,0,0.0042,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+10,conv,7,0,0,0.0042,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,160,4,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,170,45,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,180,237,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,190,573,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,200,1024,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,210,1409,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,225,1764,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,240,1941,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,260,2011,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,300,2032,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,350,2032,2032
+10,conv,7,1,1000,0.0414,20.6,hidden erase: bits at 1,430,2032,2032
+10,conv,7,1,1000,0.0414,20.6,write-back: bits at 1,515,2032,2032
+10,conv,7,1,1000,0.0414,20.6,write-back: bits at 1,525,1455,2032
+10,conv,7,1,1000,0.0414,20.6,write-back: bits at 1,535,0,2032
+10,conv,7,1,1000,0.0414,20.6,write-back: bits at 1,550,0,2032
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,440,4,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,455,110,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,470,560,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,485,1194,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,500,1637,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,520,1928,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,540,2021,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,570,2044,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,620,2048,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,700,2048,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,900,2048,2048
+10,conv,7,1,1000,0.0414,20.6,erase command: bits at 1,1500,2048,2048
+10,conv,7,1,1000,0.0414,20.6,overwrite AA by 55: wrong,,0,2048
+10,conv,7,1,1000,0.0414,20.6,overwrite 55 by AA: wrong,,0,2048
+10,conv,7,1,1000,0.0414,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+10,conv,7,1,1000,0.0414,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,160,4,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,170,29,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,180,216,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,190,605,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,200,1011,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,210,1373,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,225,1753,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,240,1919,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,260,2007,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,300,2031,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,350,2032,2032
+10,conv,7,2,3000,0.0964,16.8,hidden erase: bits at 1,430,2032,2032
+10,conv,7,2,3000,0.0964,16.8,write-back: bits at 1,515,2032,2032
+10,conv,7,2,3000,0.0964,16.8,write-back: bits at 1,525,1084,2032
+10,conv,7,2,3000,0.0964,16.8,write-back: bits at 1,535,0,2032
+10,conv,7,2,3000,0.0964,16.8,write-back: bits at 1,550,0,2032
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,440,3,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,455,103,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,470,524,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,485,1145,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,500,1636,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,520,1903,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,540,2007,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,570,2045,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,620,2048,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,700,2048,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,900,2048,2048
+10,conv,7,2,3000,0.0964,16.8,erase command: bits at 1,1500,2048,2048
+10,conv,7,2,3000,0.0964,16.8,overwrite AA by 55: wrong,,0,2048
+10,conv,7,2,3000,0.0964,16.8,overwrite 55 by AA: wrong,,0,2048
+10,conv,7,2,3000,0.0964,16.8,after overwriting: wrong in 500 slow reads,,0,2048
+10,conv,7,2,3000,0.0964,16.8,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,160,2,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,170,35,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,180,202,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,190,510,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,200,941,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,210,1316,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,225,1696,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,240,1904,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,260,1999,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,300,2029,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,350,2032,2032
+10,conv,7,3,10000,0.2897,15.9,hidden erase: bits at 1,430,2032,2032
+10,conv,7,3,10000,0.2897,15.9,write-back: bits at 1,515,2032,2032
+10,conv,7,3,10000,0.2897,15.9,write-back: bits at 1,525,1031,2032
+10,conv,7,3,10000,0.2897,15.9,write-back: bits at 1,535,0,2032
+10,conv,7,3,10000,0.2897,15.9,write-back: bits at 1,550,0,2032
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,440,4,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,455,95,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,470,495,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,485,1117,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,500,1572,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,520,1888,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,540,2001,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,570,2044,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,620,2048,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,700,2048,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,900,2048,2048
+10,conv,7,3,10000,0.2897,15.9,erase command: bits at 1,1500,2048,2048
+10,conv,7,3,10000,0.2897,15.9,overwrite AA by 55: wrong,,0,2048
+10,conv,7,3,10000,0.2897,15.9,overwrite 55 by AA: wrong,,0,2048
+10,conv,7,3,10000,0.2897,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+10,conv,7,3,10000,0.2897,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,160,1,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,170,32,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,180,147,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,190,440,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,200,835,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,210,1283,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,225,1653,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,240,1864,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,260,1986,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,300,2029,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,350,2032,2032
+10,conv,7,4,30000,0.6669,15.9,hidden erase: bits at 1,430,2032,2032
+10,conv,7,4,30000,0.6669,15.9,write-back: bits at 1,515,2032,2032
+10,conv,7,4,30000,0.6669,15.9,write-back: bits at 1,525,686,2032
+10,conv,7,4,30000,0.6669,15.9,write-back: bits at 1,535,0,2032
+10,conv,7,4,30000,0.6669,15.9,write-back: bits at 1,550,0,2032
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,440,3,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,455,77,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,470,452,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,485,990,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,500,1513,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,520,1864,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,540,1985,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,570,2043,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,620,2047,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,700,2048,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,900,2048,2048
+10,conv,7,4,30000,0.6669,15.9,erase command: bits at 1,1500,2048,2048
+10,conv,7,4,30000,0.6669,15.9,overwrite AA by 55: wrong,,0,2048
+10,conv,7,4,30000,0.6669,15.9,overwrite 55 by AA: wrong,,0,2048
+10,conv,7,4,30000,0.6669,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+10,conv,7,4,30000,0.6669,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,160,2,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,170,17,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,180,95,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,190,319,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,200,681,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,210,1101,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,225,1517,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,240,1804,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,260,1957,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,300,2026,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,350,2032,2032
+10,conv,7,5,100000,1.9825,15.4,hidden erase: bits at 1,430,2032,2032
+10,conv,7,5,100000,1.9825,15.4,write-back: bits at 1,515,2031,2032
+10,conv,7,5,100000,1.9825,15.4,write-back: bits at 1,525,699,2032
+10,conv,7,5,100000,1.9825,15.4,write-back: bits at 1,535,0,2032
+10,conv,7,5,100000,1.9825,15.4,write-back: bits at 1,550,0,2032
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,440,0,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,455,33,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,470,297,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,485,848,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,500,1354,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,520,1769,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,540,1962,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,570,2033,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,620,2046,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,700,2048,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,900,2048,2048
+10,conv,7,5,100000,1.9825,15.4,erase command: bits at 1,1500,2048,2048
+10,conv,7,5,100000,1.9825,15.4,overwrite AA by 55: wrong,,2,2048
+10,conv,7,5,100000,1.9825,15.4,overwrite 55 by AA: wrong,,1,2048
+10,conv,7,5,100000,1.9825,15.4,after overwriting: wrong in 500 slow reads,,2,2048
+10,conv,7,5,100000,1.9825,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,160,0,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,170,7,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,180,61,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,190,185,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,200,473,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,210,818,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,225,1279,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,240,1658,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,260,1895,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,300,2012,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,350,2030,2032
+10,conv,7,6,300000,4.1575,15.9,hidden erase: bits at 1,430,2032,2032
+10,conv,7,6,300000,4.1575,15.9,write-back: bits at 1,515,2028,2032
+10,conv,7,6,300000,4.1575,15.9,write-back: bits at 1,525,288,2032
+10,conv,7,6,300000,4.1575,15.9,write-back: bits at 1,535,0,2032
+10,conv,7,6,300000,4.1575,15.9,write-back: bits at 1,550,0,2032
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,440,1,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,455,16,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,470,195,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,485,607,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,500,1128,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,520,1631,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,540,1889,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,570,2002,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,620,2045,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,700,2047,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,900,2048,2048
+10,conv,7,6,300000,4.1575,15.9,erase command: bits at 1,1500,2048,2048
+10,conv,7,6,300000,4.1575,15.9,overwrite AA by 55: wrong,,7,2048
+10,conv,7,6,300000,4.1575,15.9,overwrite 55 by AA: wrong,,11,2048
+10,conv,7,6,300000,4.1575,15.9,after overwriting: wrong in 500 slow reads,,8,2048
+10,conv,7,6,300000,4.1575,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,160,0,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,170,1,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,180,9,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,190,73,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,200,183,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,210,404,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,225,823,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,240,1235,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,260,1666,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,300,1955,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,350,2026,2032
+10,conv,7,7,1000000,11.6814,15.4,hidden erase: bits at 1,430,2032,2032
+10,conv,7,7,1000000,11.6814,15.4,write-back: bits at 1,515,1975,2032
+10,conv,7,7,1000000,11.6814,15.4,write-back: bits at 1,525,56,2032
+10,conv,7,7,1000000,11.6814,15.4,write-back: bits at 1,535,0,2032
+10,conv,7,7,1000000,11.6814,15.4,write-back: bits at 1,550,0,2032
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,440,0,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,455,4,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,470,58,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,485,278,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,500,631,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,520,1190,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,540,1621,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,570,1910,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,620,2031,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,700,2048,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,900,2048,2048
+10,conv,7,7,1000000,11.6814,15.4,erase command: bits at 1,1500,2048,2048
+10,conv,7,7,1000000,11.6814,15.4,overwrite AA by 55: wrong,,109,2048
+10,conv,7,7,1000000,11.6814,15.4,overwrite 55 by AA: wrong,,85,2048
+10,conv,7,7,1000000,11.6814,15.4,after overwriting: wrong in 500 slow reads,,88,2048
+10,conv,7,7,1000000,11.6814,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,160,7,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,170,115,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,180,438,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,190,863,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,200,1281,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,210,1586,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,225,1864,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,240,1976,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,260,2020,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,300,2032,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,350,2032,2032
+12,append,1,0,0,0.0044,19.2,hidden erase: bits at 1,430,2032,2032
+12,append,1,0,0,0.0044,19.2,write-back: bits at 1,515,2032,2032
+12,append,1,0,0,0.0044,19.2,write-back: bits at 1,525,1488,2032
+12,append,1,0,0,0.0044,19.2,write-back: bits at 1,535,0,2032
+12,append,1,0,0,0.0044,19.2,write-back: bits at 1,550,0,2032
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,440,11,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,455,209,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,470,776,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,485,1366,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,500,1728,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,520,1974,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,540,2026,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,570,2047,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,620,2048,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,700,2048,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,900,2048,2048
+12,append,1,0,0,0.0044,19.2,erase command: bits at 1,1500,2048,2048
+12,append,1,0,0,0.0044,19.2,overwrite AA by 55: wrong,,0,2048
+12,append,1,0,0,0.0044,19.2,overwrite 55 by AA: wrong,,0,2048
+12,append,1,0,0,0.0044,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+12,append,1,0,0,0.0044,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,160,9,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,170,74,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,180,348,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,190,739,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,200,1180,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,210,1508,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,225,1821,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,240,1957,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,260,2023,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,300,2032,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,350,2032,2032
+12,append,1,1,1000,0.0417,20.6,hidden erase: bits at 1,430,2032,2032
+12,append,1,1,1000,0.0417,20.6,write-back: bits at 1,515,2032,2032
+12,append,1,1,1000,0.0417,20.6,write-back: bits at 1,525,1498,2032
+12,append,1,1,1000,0.0417,20.6,write-back: bits at 1,535,0,2032
+12,append,1,1,1000,0.0417,20.6,write-back: bits at 1,550,0,2032
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,440,6,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,455,176,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,470,695,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,485,1342,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,500,1714,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,520,1970,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,540,2028,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,570,2045,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,620,2048,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,700,2048,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,900,2048,2048
+12,append,1,1,1000,0.0417,20.6,erase command: bits at 1,1500,2048,2048
+12,append,1,1,1000,0.0417,20.6,overwrite AA by 55: wrong,,0,2048
+12,append,1,1,1000,0.0417,20.6,overwrite 55 by AA: wrong,,0,2048
+12,append,1,1,1000,0.0417,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+12,append,1,1,1000,0.0417,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,160,8,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,170,125,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,180,471,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,190,862,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,200,1316,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,210,1597,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,225,1869,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,240,1974,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,260,2018,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,300,2032,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,350,2032,2032
+14,append,27,0,0,0.0047,19.2,hidden erase: bits at 1,430,2032,2032
+14,append,27,0,0,0.0047,19.2,write-back: bits at 1,515,2032,2032
+14,append,27,0,0,0.0047,19.2,write-back: bits at 1,525,1570,2032
+14,append,27,0,0,0.0047,19.2,write-back: bits at 1,535,0,2032
+14,append,27,0,0,0.0047,19.2,write-back: bits at 1,550,0,2032
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,440,11,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,455,200,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,470,778,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,485,1398,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,500,1767,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,520,1965,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,540,2035,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,570,2047,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,620,2048,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,700,2048,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,900,2048,2048
+14,append,27,0,0,0.0047,19.2,erase command: bits at 1,1500,2048,2048
+14,append,27,0,0,0.0047,19.2,overwrite AA by 55: wrong,,0,2048
+14,append,27,0,0,0.0047,19.2,overwrite 55 by AA: wrong,,0,2048
+14,append,27,0,0,0.0047,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+14,append,27,0,0,0.0047,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,160,9,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,170,66,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,180,312,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,190,644,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,200,1064,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,210,1428,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,225,1761,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,240,1917,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,260,2008,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,300,2032,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,350,2032,2032
+14,append,27,1,10000,0.29,15.9,hidden erase: bits at 1,430,2032,2032
+14,append,27,1,10000,0.29,15.9,write-back: bits at 1,515,2032,2032
+14,append,27,1,10000,0.29,15.9,write-back: bits at 1,525,1111,2032
+14,append,27,1,10000,0.29,15.9,write-back: bits at 1,535,0,2032
+14,append,27,1,10000,0.29,15.9,write-back: bits at 1,550,0,2032
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,440,5,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,455,167,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,470,670,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,485,1284,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,500,1657,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,520,1929,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,540,2015,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,570,2046,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,620,2048,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,700,2048,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,900,2048,2048
+14,append,27,1,10000,0.29,15.9,erase command: bits at 1,1500,2048,2048
+14,append,27,1,10000,0.29,15.9,overwrite AA by 55: wrong,,0,2048
+14,append,27,1,10000,0.29,15.9,overwrite 55 by AA: wrong,,0,2048
+14,append,27,1,10000,0.29,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+14,append,27,1,10000,0.29,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,160,6,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,170,137,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,180,500,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,190,908,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,200,1339,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,210,1626,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,225,1882,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,240,1989,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,260,2023,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,300,2032,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,350,2032,2032
+16,append,21,0,0,0.005,19.2,hidden erase: bits at 1,430,2032,2032
+16,append,21,0,0,0.005,19.2,write-back: bits at 1,515,2032,2032
+16,append,21,0,0,0.005,19.2,write-back: bits at 1,525,1688,2032
+16,append,21,0,0,0.005,19.2,write-back: bits at 1,535,1,2032
+16,append,21,0,0,0.005,19.2,write-back: bits at 1,550,0,2032
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,440,6,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,455,223,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,470,855,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,485,1408,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,500,1794,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,520,1981,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,540,2034,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,570,2047,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,620,2048,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,700,2048,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,900,2048,2048
+16,append,21,0,0,0.005,19.2,erase command: bits at 1,1500,2048,2048
+16,append,21,0,0,0.005,19.2,overwrite AA by 55: wrong,,0,2048
+16,append,21,0,0,0.005,19.2,overwrite 55 by AA: wrong,,0,2048
+16,append,21,0,0,0.005,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+16,append,21,0,0,0.005,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,160,5,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,170,54,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,180,293,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,190,681,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,200,1078,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,210,1432,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,225,1787,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,240,1945,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,260,2007,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,300,2031,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,350,2032,2032
+16,append,21,1,100000,1.9825,15.4,hidden erase: bits at 1,430,2032,2032
+16,append,21,1,100000,1.9825,15.4,write-back: bits at 1,515,2031,2032
+16,append,21,1,100000,1.9825,15.4,write-back: bits at 1,525,1009,2032
+16,append,21,1,100000,1.9825,15.4,write-back: bits at 1,535,0,2032
+16,append,21,1,100000,1.9825,15.4,write-back: bits at 1,550,0,2032
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,440,1,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,455,132,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,470,633,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,485,1278,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,500,1670,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,520,1935,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,540,2018,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,570,2045,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,620,2048,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,700,2048,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,900,2048,2048
+16,append,21,1,100000,1.9825,15.4,erase command: bits at 1,1500,2048,2048
+16,append,21,1,100000,1.9825,15.4,overwrite AA by 55: wrong,,0,2048
+16,append,21,1,100000,1.9825,15.4,overwrite 55 by AA: wrong,,0,2048
+16,append,21,1,100000,1.9825,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+16,append,21,1,100000,1.9825,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,160,11,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,170,103,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,180,379,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,190,828,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,200,1240,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,210,1573,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,225,1843,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,240,1961,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,260,2017,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,300,2032,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,350,2032,2032
+18,append,15,0,0,0.005,19.2,hidden erase: bits at 1,430,2032,2032
+18,append,15,0,0,0.005,19.2,write-back: bits at 1,515,2032,2032
+18,append,15,0,0,0.005,19.2,write-back: bits at 1,525,1713,2032
+18,append,15,0,0,0.005,19.2,write-back: bits at 1,535,0,2032
+18,append,15,0,0,0.005,19.2,write-back: bits at 1,550,0,2032
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,440,6,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,455,182,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,470,744,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,485,1340,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,500,1740,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,520,1957,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,540,2027,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,570,2047,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,620,2047,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,700,2048,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,900,2048,2048
+18,append,15,0,0,0.005,19.2,erase command: bits at 1,1500,2048,2048
+18,append,15,0,0,0.005,19.2,overwrite AA by 55: wrong,,0,2048
+18,append,15,0,0,0.005,19.2,overwrite 55 by AA: wrong,,0,2048
+18,append,15,0,0,0.005,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,0,0,0.005,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,160,6,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,170,73,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,180,272,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,190,679,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,200,1135,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,210,1497,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,225,1794,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,240,1940,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,260,2018,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,300,2031,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,350,2032,2032
+18,append,15,1,1000,0.0417,20.6,hidden erase: bits at 1,430,2032,2032
+18,append,15,1,1000,0.0417,20.6,write-back: bits at 1,515,2032,2032
+18,append,15,1,1000,0.0417,20.6,write-back: bits at 1,525,1495,2032
+18,append,15,1,1000,0.0417,20.6,write-back: bits at 1,535,2,2032
+18,append,15,1,1000,0.0417,20.6,write-back: bits at 1,550,0,2032
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,440,3,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,455,136,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,470,666,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,485,1265,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,500,1686,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,520,1940,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,540,2016,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,570,2046,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,620,2048,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,700,2048,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,900,2048,2048
+18,append,15,1,1000,0.0417,20.6,erase command: bits at 1,1500,2048,2048
+18,append,15,1,1000,0.0417,20.6,overwrite AA by 55: wrong,,0,2048
+18,append,15,1,1000,0.0417,20.6,overwrite 55 by AA: wrong,,0,2048
+18,append,15,1,1000,0.0417,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,1,1000,0.0417,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,160,6,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,170,54,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,180,254,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,190,668,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,200,1086,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,210,1452,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,225,1771,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,240,1931,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,260,2005,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,300,2030,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,350,2032,2032
+18,append,15,2,3000,0.0964,16.8,hidden erase: bits at 1,430,2032,2032
+18,append,15,2,3000,0.0964,16.8,write-back: bits at 1,515,2032,2032
+18,append,15,2,3000,0.0964,16.8,write-back: bits at 1,525,1259,2032
+18,append,15,2,3000,0.0964,16.8,write-back: bits at 1,535,1,2032
+18,append,15,2,3000,0.0964,16.8,write-back: bits at 1,550,0,2032
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,440,4,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,455,120,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,470,603,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,485,1238,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,500,1661,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,520,1922,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,540,2009,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,570,2045,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,620,2047,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,700,2048,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,900,2048,2048
+18,append,15,2,3000,0.0964,16.8,erase command: bits at 1,1500,2048,2048
+18,append,15,2,3000,0.0964,16.8,overwrite AA by 55: wrong,,0,2048
+18,append,15,2,3000,0.0964,16.8,overwrite 55 by AA: wrong,,0,2048
+18,append,15,2,3000,0.0964,16.8,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,2,3000,0.0964,16.8,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,160,5,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,170,57,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,180,270,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,190,582,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,200,1013,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,210,1374,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,225,1758,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,240,1925,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,260,2006,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,300,2031,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,350,2032,2032
+18,append,15,3,10000,0.2903,15.9,hidden erase: bits at 1,430,2032,2032
+18,append,15,3,10000,0.2903,15.9,write-back: bits at 1,515,2032,2032
+18,append,15,3,10000,0.2903,15.9,write-back: bits at 1,525,1310,2032
+18,append,15,3,10000,0.2903,15.9,write-back: bits at 1,535,0,2032
+18,append,15,3,10000,0.2903,15.9,write-back: bits at 1,550,0,2032
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,440,4,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,455,138,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,470,548,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,485,1167,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,500,1597,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,520,1900,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,540,2010,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,570,2044,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,620,2048,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,700,2048,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,900,2048,2048
+18,append,15,3,10000,0.2903,15.9,erase command: bits at 1,1500,2048,2048
+18,append,15,3,10000,0.2903,15.9,overwrite AA by 55: wrong,,0,2048
+18,append,15,3,10000,0.2903,15.9,overwrite 55 by AA: wrong,,0,2048
+18,append,15,3,10000,0.2903,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,3,10000,0.2903,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,160,4,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,170,42,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,180,192,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,190,504,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,200,963,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,210,1290,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,225,1710,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,240,1897,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,260,2000,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,300,2030,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,350,2032,2032
+18,append,15,4,30000,0.6672,15.4,hidden erase: bits at 1,430,2032,2032
+18,append,15,4,30000,0.6672,15.4,write-back: bits at 1,515,2032,2032
+18,append,15,4,30000,0.6672,15.4,write-back: bits at 1,525,1111,2032
+18,append,15,4,30000,0.6672,15.4,write-back: bits at 1,535,0,2032
+18,append,15,4,30000,0.6672,15.4,write-back: bits at 1,550,0,2032
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,440,6,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,455,104,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,470,537,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,485,1115,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,500,1575,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,520,1887,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,540,1998,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,570,2043,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,620,2048,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,700,2048,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,900,2048,2048
+18,append,15,4,30000,0.6672,15.4,erase command: bits at 1,1500,2048,2048
+18,append,15,4,30000,0.6672,15.4,overwrite AA by 55: wrong,,0,2048
+18,append,15,4,30000,0.6672,15.4,overwrite 55 by AA: wrong,,0,2048
+18,append,15,4,30000,0.6672,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,4,30000,0.6672,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,160,4,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,170,22,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,180,150,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,190,456,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,200,855,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,210,1217,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,225,1630,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,240,1846,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,260,1980,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,300,2029,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,350,2032,2032
+18,append,15,5,100000,1.9828,15.4,hidden erase: bits at 1,430,2032,2032
+18,append,15,5,100000,1.9828,15.4,write-back: bits at 1,515,2032,2032
+18,append,15,5,100000,1.9828,15.4,write-back: bits at 1,525,1056,2032
+18,append,15,5,100000,1.9828,15.4,write-back: bits at 1,535,0,2032
+18,append,15,5,100000,1.9828,15.4,write-back: bits at 1,550,0,2032
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,440,2,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,455,87,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,470,448,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,485,1027,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,500,1478,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,520,1840,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,540,1994,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,570,2042,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,620,2048,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,700,2048,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,900,2048,2048
+18,append,15,5,100000,1.9828,15.4,erase command: bits at 1,1500,2048,2048
+18,append,15,5,100000,1.9828,15.4,overwrite AA by 55: wrong,,0,2048
+18,append,15,5,100000,1.9828,15.4,overwrite 55 by AA: wrong,,0,2048
+18,append,15,5,100000,1.9828,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,5,100000,1.9828,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,160,0,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,170,17,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,180,130,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,190,390,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,200,710,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,210,1102,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,225,1536,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,240,1810,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,260,1964,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,300,2026,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,350,2032,2032
+18,append,15,6,300000,4.1578,15.4,hidden erase: bits at 1,430,2032,2032
+18,append,15,6,300000,4.1578,15.4,write-back: bits at 1,515,2032,2032
+18,append,15,6,300000,4.1578,15.4,write-back: bits at 1,525,766,2032
+18,append,15,6,300000,4.1578,15.4,write-back: bits at 1,535,0,2032
+18,append,15,6,300000,4.1578,15.4,write-back: bits at 1,550,0,2032
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,440,1,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,455,64,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,470,354,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,485,873,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,500,1388,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,520,1775,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,540,1952,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,570,2037,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,620,2047,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,700,2048,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,900,2048,2048
+18,append,15,6,300000,4.1578,15.4,erase command: bits at 1,1500,2048,2048
+18,append,15,6,300000,4.1578,15.4,overwrite AA by 55: wrong,,1,2048
+18,append,15,6,300000,4.1578,15.4,overwrite 55 by AA: wrong,,1,2048
+18,append,15,6,300000,4.1578,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+18,append,15,6,300000,4.1578,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,160,1,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,170,14,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,180,75,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,190,258,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,200,596,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,210,925,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,225,1412,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,240,1723,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,260,1912,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,300,2018,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,350,2031,2032
+18,append,15,7,1000000,11.6817,15.4,hidden erase: bits at 1,430,2032,2032
+18,append,15,7,1000000,11.6817,15.4,write-back: bits at 1,515,2029,2032
+18,append,15,7,1000000,11.6817,15.4,write-back: bits at 1,525,593,2032
+18,append,15,7,1000000,11.6817,15.4,write-back: bits at 1,535,0,2032
+18,append,15,7,1000000,11.6817,15.4,write-back: bits at 1,550,0,2032
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,440,1,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,455,42,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,470,262,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,485,737,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,500,1229,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,520,1705,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,540,1909,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,570,2018,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,620,2048,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,700,2048,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,900,2048,2048
+18,append,15,7,1000000,11.6817,15.4,erase command: bits at 1,1500,2048,2048
+18,append,15,7,1000000,11.6817,15.4,overwrite AA by 55: wrong,,4,2048
+18,append,15,7,1000000,11.6817,15.4,overwrite 55 by AA: wrong,,0,2048
+18,append,15,7,1000000,11.6817,15.4,after overwriting: wrong in 500 slow reads,,2,2048
+18,append,15,7,1000000,11.6817,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,160,17,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,170,146,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,180,480,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,190,894,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,200,1345,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,210,1642,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,225,1881,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,240,1980,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,260,2023,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,300,2031,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,350,2032,2032
+20,log,9,0,0,0.0053,19.2,hidden erase: bits at 1,430,2032,2032
+20,log,9,0,0,0.0053,19.2,write-back: bits at 1,515,2032,2032
+20,log,9,0,0,0.0053,19.2,write-back: bits at 1,525,1477,2032
+20,log,9,0,0,0.0053,19.2,write-back: bits at 1,535,0,2032
+20,log,9,0,0,0.0053,19.2,write-back: bits at 1,550,0,2032
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,440,7,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,455,201,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,470,796,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,485,1430,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,500,1774,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,520,1977,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,540,2037,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,570,2046,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,620,2048,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,700,2048,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,900,2048,2048
+20,log,9,0,0,0.0053,19.2,erase command: bits at 1,1500,2048,2048
+20,log,9,0,0,0.0053,19.2,overwrite AA by 55: wrong,,0,2048
+20,log,9,0,0,0.0053,19.2,overwrite 55 by AA: wrong,,0,2048
+20,log,9,0,0,0.0053,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+20,log,9,0,0,0.0053,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,160,6,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,170,107,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,180,393,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,190,811,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,200,1227,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,210,1605,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,225,1860,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,240,1972,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,260,2019,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,300,2031,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,350,2032,2032
+20,log,9,1,10,0.0419,20.6,hidden erase: bits at 1,430,2032,2032
+20,log,9,1,10,0.0419,20.6,write-back: bits at 1,515,2032,2032
+20,log,9,1,10,0.0419,20.6,write-back: bits at 1,525,1728,2032
+20,log,9,1,10,0.0419,20.6,write-back: bits at 1,535,0,2032
+20,log,9,1,10,0.0419,20.6,write-back: bits at 1,550,0,2032
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,440,9,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,455,183,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,470,757,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,485,1359,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,500,1756,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,520,1980,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,540,2030,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,570,2047,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,620,2048,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,700,2048,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,900,2048,2048
+20,log,9,1,10,0.0419,20.6,erase command: bits at 1,1500,2048,2048
+20,log,9,1,10,0.0419,20.6,overwrite AA by 55: wrong,,0,2048
+20,log,9,1,10,0.0419,20.6,overwrite 55 by AA: wrong,,0,2048
+20,log,9,1,10,0.0419,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+20,log,9,1,10,0.0419,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,160,4,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,170,74,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,180,302,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,190,776,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,200,1221,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,210,1528,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,225,1837,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,240,1957,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,260,2016,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,300,2030,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,350,2032,2032
+20,log,9,2,100,0.2914,15.9,hidden erase: bits at 1,430,2032,2032
+20,log,9,2,100,0.2914,15.9,write-back: bits at 1,515,2032,2032
+20,log,9,2,100,0.2914,15.9,write-back: bits at 1,525,1299,2032
+20,log,9,2,100,0.2914,15.9,write-back: bits at 1,535,0,2032
+20,log,9,2,100,0.2914,15.9,write-back: bits at 1,550,0,2032
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,440,7,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,455,173,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,470,738,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,485,1352,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,500,1730,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,520,1967,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,540,2030,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,570,2044,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,620,2048,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,700,2048,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,900,2048,2048
+20,log,9,2,100,0.2914,15.9,erase command: bits at 1,1500,2048,2048
+20,log,9,2,100,0.2914,15.9,overwrite AA by 55: wrong,,0,2048
+20,log,9,2,100,0.2914,15.9,overwrite 55 by AA: wrong,,0,2048
+20,log,9,2,100,0.2914,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+20,log,9,2,100,0.2914,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,160,5,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,170,52,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,180,264,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,190,698,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,200,1090,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,210,1413,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,225,1778,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,240,1930,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,260,2003,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,300,2032,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,350,2032,2032
+20,log,9,3,1000,1.9836,15.4,hidden erase: bits at 1,430,2032,2032
+20,log,9,3,1000,1.9836,15.4,write-back: bits at 1,515,2032,2032
+20,log,9,3,1000,1.9836,15.4,write-back: bits at 1,525,1132,2032
+20,log,9,3,1000,1.9836,15.4,write-back: bits at 1,535,0,2032
+20,log,9,3,1000,1.9836,15.4,write-back: bits at 1,550,0,2032
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,440,2,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,455,125,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,470,633,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,485,1257,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,500,1656,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,520,1925,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,540,2017,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,570,2043,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,620,2048,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,700,2048,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,900,2048,2048
+20,log,9,3,1000,1.9836,15.4,erase command: bits at 1,1500,2048,2048
+20,log,9,3,1000,1.9836,15.4,overwrite AA by 55: wrong,,0,2048
+20,log,9,3,1000,1.9836,15.4,overwrite 55 by AA: wrong,,0,2048
+20,log,9,3,1000,1.9836,15.4,after overwriting: wrong in 500 slow reads,,0,2048
+20,log,9,3,1000,1.9836,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,160,3,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,170,50,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,180,245,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,190,549,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,200,1001,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,210,1347,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,225,1713,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,240,1898,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,260,2000,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,300,2030,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,350,2032,2032
+20,log,9,4,3000,4.1586,15.9,hidden erase: bits at 1,430,2032,2032
+20,log,9,4,3000,4.1586,15.9,write-back: bits at 1,515,2031,2032
+20,log,9,4,3000,4.1586,15.9,write-back: bits at 1,525,1131,2032
+20,log,9,4,3000,4.1586,15.9,write-back: bits at 1,535,0,2032
+20,log,9,4,3000,4.1586,15.9,write-back: bits at 1,550,0,2032
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,440,4,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,455,97,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,470,523,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,485,1127,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,500,1603,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,520,1892,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,540,2003,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,570,2041,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,620,2048,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,700,2048,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,900,2048,2048
+20,log,9,4,3000,4.1586,15.9,erase command: bits at 1,1500,2048,2048
+20,log,9,4,3000,4.1586,15.9,overwrite AA by 55: wrong,,0,2048
+20,log,9,4,3000,4.1586,15.9,overwrite 55 by AA: wrong,,0,2048
+20,log,9,4,3000,4.1586,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+20,log,9,4,3000,4.1586,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,160,6,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,170,21,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,180,163,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,190,478,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,200,855,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,210,1164,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,225,1611,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,240,1837,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,260,1966,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,300,2028,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,350,2032,2032
+20,log,9,5,10000,11.6825,15.4,hidden erase: bits at 1,430,2032,2032
+20,log,9,5,10000,11.6825,15.4,write-back: bits at 1,515,2032,2032
+20,log,9,5,10000,11.6825,15.4,write-back: bits at 1,525,682,2032
+20,log,9,5,10000,11.6825,15.4,write-back: bits at 1,535,0,2032
+20,log,9,5,10000,11.6825,15.4,write-back: bits at 1,550,0,2032
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,440,1,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,455,73,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,470,422,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,485,978,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,500,1447,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,520,1832,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,540,1979,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,570,2036,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,620,2048,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,700,2048,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,900,2048,2048
+20,log,9,5,10000,11.6825,15.4,erase command: bits at 1,1500,2048,2048
+20,log,9,5,10000,11.6825,15.4,overwrite AA by 55: wrong,,0,2048
+20,log,9,5,10000,11.6825,15.4,overwrite 55 by AA: wrong,,2,2048
+20,log,9,5,10000,11.6825,15.4,after overwriting: wrong in 500 slow reads,,2,2048
+20,log,9,5,10000,11.6825,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,160,10,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,170,91,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,180,357,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,190,733,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,200,1107,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,210,1514,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,225,1843,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,240,1956,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,260,2016,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,300,2031,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,350,2032,2032
+22,log,3,0,0,0.0056,19.2,hidden erase: bits at 1,430,2032,2032
+22,log,3,0,0,0.0056,19.2,write-back: bits at 1,515,2032,2032
+22,log,3,0,0,0.0056,19.2,write-back: bits at 1,525,1619,2032
+22,log,3,0,0,0.0056,19.2,write-back: bits at 1,535,1,2032
+22,log,3,0,0,0.0056,19.2,write-back: bits at 1,550,0,2032
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,440,6,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,455,142,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,470,625,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,485,1253,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,500,1689,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,520,1948,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,540,2019,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,570,2046,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,620,2048,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,700,2048,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,900,2048,2048
+22,log,3,0,0,0.0056,19.2,erase command: bits at 1,1500,2048,2048
+22,log,3,0,0,0.0056,19.2,overwrite AA by 55: wrong,,0,2048
+22,log,3,0,0,0.0056,19.2,overwrite 55 by AA: wrong,,0,2048
+22,log,3,0,0,0.0056,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+22,log,3,0,0,0.0056,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,160,2,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,170,69,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,180,252,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,190,639,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,200,1075,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,210,1445,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,225,1803,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,240,1958,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,260,2006,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,300,2032,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,350,2032,2032
+22,log,3,1,10,0.0422,20.6,hidden erase: bits at 1,430,2032,2032
+22,log,3,1,10,0.0422,20.6,write-back: bits at 1,515,2032,2032
+22,log,3,1,10,0.0422,20.6,write-back: bits at 1,525,1357,2032
+22,log,3,1,10,0.0422,20.6,write-back: bits at 1,535,0,2032
+22,log,3,1,10,0.0422,20.6,write-back: bits at 1,550,0,2032
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,440,1,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,455,128,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,470,605,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,485,1200,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,500,1695,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,520,1933,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,540,2028,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,570,2044,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,620,2048,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,700,2048,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,900,2048,2048
+22,log,3,1,10,0.0422,20.6,erase command: bits at 1,1500,2048,2048
+22,log,3,1,10,0.0422,20.6,overwrite AA by 55: wrong,,0,2048
+22,log,3,1,10,0.0422,20.6,overwrite 55 by AA: wrong,,0,2048
+22,log,3,1,10,0.0422,20.6,after overwriting: wrong in 500 slow reads,,0,2048
+22,log,3,1,10,0.0422,20.6,after erase and write: wrong in 500 slow reads,,0,2048
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,160,5,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,170,53,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,180,240,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,190,540,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,200,967,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,210,1329,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,225,1738,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,240,1920,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,260,2000,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,300,2030,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,350,2032,2032
+22,log,3,2,100,0.2917,15.9,hidden erase: bits at 1,430,2032,2032
+22,log,3,2,100,0.2917,15.9,write-back: bits at 1,515,2031,2032
+22,log,3,2,100,0.2917,15.9,write-back: bits at 1,525,1050,2032
+22,log,3,2,100,0.2917,15.9,write-back: bits at 1,535,0,2032
+22,log,3,2,100,0.2917,15.9,write-back: bits at 1,550,0,2032
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,440,4,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,455,114,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,470,508,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,485,1122,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,500,1616,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,520,1900,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,540,2007,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,570,2042,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,620,2048,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,700,2048,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,900,2048,2048
+22,log,3,2,100,0.2917,15.9,erase command: bits at 1,1500,2048,2048
+22,log,3,2,100,0.2917,15.9,overwrite AA by 55: wrong,,0,2048
+22,log,3,2,100,0.2917,15.9,overwrite 55 by AA: wrong,,0,2048
+22,log,3,2,100,0.2917,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+22,log,3,2,100,0.2917,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,160,1,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,170,28,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,180,144,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,190,382,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,200,732,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,210,1108,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,225,1581,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,240,1825,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,260,1963,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,300,2029,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,350,2032,2032
+22,log,3,3,1000,1.9839,15.4,hidden erase: bits at 1,430,2032,2032
+22,log,3,3,1000,1.9839,15.4,write-back: bits at 1,515,2032,2032
+22,log,3,3,1000,1.9839,15.4,write-back: bits at 1,525,840,2032
+22,log,3,3,1000,1.9839,15.4,write-back: bits at 1,535,0,2032
+22,log,3,3,1000,1.9839,15.4,write-back: bits at 1,550,0,2032
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,440,1,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,455,60,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,470,354,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,485,908,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,500,1333,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,520,1797,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,540,1968,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,570,2029,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,620,2048,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,700,2048,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,900,2048,2048
+22,log,3,3,1000,1.9839,15.4,erase command: bits at 1,1500,2048,2048
+22,log,3,3,1000,1.9839,15.4,overwrite AA by 55: wrong,,0,2048
+22,log,3,3,1000,1.9839,15.4,overwrite 55 by AA: wrong,,1,2048
+22,log,3,3,1000,1.9839,15.4,after overwriting: wrong in 500 slow reads,,2,2048
+22,log,3,3,1000,1.9839,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,160,1,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,170,20,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,180,96,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,190,281,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,200,588,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,210,960,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,225,1403,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,240,1739,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,260,1918,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,300,2018,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,350,2031,2032
+22,log,3,4,3000,4.1589,15.9,hidden erase: bits at 1,430,2032,2032
+22,log,3,4,3000,4.1589,15.9,write-back: bits at 1,515,2030,2032
+22,log,3,4,3000,4.1589,15.9,write-back: bits at 1,525,671,2032
+22,log,3,4,3000,4.1589,15.9,write-back: bits at 1,535,0,2032
+22,log,3,4,3000,4.1589,15.9,write-back: bits at 1,550,0,2032
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,440,1,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,455,34,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,470,271,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,485,729,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,500,1180,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,520,1694,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,540,1928,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,570,2022,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,620,2047,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,700,2048,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,900,2048,2048
+22,log,3,4,3000,4.1589,15.9,erase command: bits at 1,1500,2048,2048
+22,log,3,4,3000,4.1589,15.9,overwrite AA by 55: wrong,,3,2048
+22,log,3,4,3000,4.1589,15.9,overwrite 55 by AA: wrong,,4,2048
+22,log,3,4,3000,4.1589,15.9,after overwriting: wrong in 500 slow reads,,4,2048
+22,log,3,4,3000,4.1589,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,160,0,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,170,7,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,180,52,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,190,191,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,200,423,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,210,715,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,225,1151,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,240,1572,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,260,1854,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,300,2006,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,350,2031,2032
+22,log,3,5,10000,11.6825,15.4,hidden erase: bits at 1,430,2032,2032
+22,log,3,5,10000,11.6825,15.4,write-back: bits at 1,515,2025,2032
+22,log,3,5,10000,11.6825,15.4,write-back: bits at 1,525,323,2032
+22,log,3,5,10000,11.6825,15.4,write-back: bits at 1,535,0,2032
+22,log,3,5,10000,11.6825,15.4,write-back: bits at 1,550,0,2032
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,440,0,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,455,26,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,470,178,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,485,514,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,500,970,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,520,1499,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,540,1851,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,570,1994,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,620,2043,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,700,2048,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,900,2048,2048
+22,log,3,5,10000,11.6825,15.4,erase command: bits at 1,1500,2048,2048
+22,log,3,5,10000,11.6825,15.4,overwrite AA by 55: wrong,,9,2048
+22,log,3,5,10000,11.6825,15.4,overwrite 55 by AA: wrong,,9,2048
+22,log,3,5,10000,11.6825,15.4,after overwriting: wrong in 500 slow reads,,11,2048
+22,log,3,5,10000,11.6825,15.4,after erase and write: wrong in 500 slow reads,,0,2048
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,160,29,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,170,177,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,180,545,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,190,1016,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,200,1369,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,210,1663,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,225,1903,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,240,1991,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,260,2025,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,300,2031,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,350,2032,2032
+24,rest-conv,29,0,0,0.0058,19.2,hidden erase: bits at 1,430,2032,2032
+24,rest-conv,29,0,0,0.0058,19.2,write-back: bits at 1,515,2032,2032
+24,rest-conv,29,0,0,0.0058,19.2,write-back: bits at 1,525,1462,2032
+24,rest-conv,29,0,0,0.0058,19.2,write-back: bits at 1,535,1,2032
+24,rest-conv,29,0,0,0.0058,19.2,write-back: bits at 1,550,0,2032
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,440,22,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,455,293,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,470,927,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,485,1473,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,500,1812,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,520,1991,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,540,2039,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,570,2046,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,620,2048,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,700,2048,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,900,2048,2048
+24,rest-conv,29,0,0,0.0058,19.2,erase command: bits at 1,1500,2048,2048
+24,rest-conv,29,0,0,0.0058,19.2,overwrite AA by 55: wrong,,0,2048
+24,rest-conv,29,0,0,0.0058,19.2,overwrite 55 by AA: wrong,,0,2048
+24,rest-conv,29,0,0,0.0058,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+24,rest-conv,29,0,0,0.0058,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,160,14,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,170,82,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,180,353,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,190,793,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,200,1207,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,210,1533,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,225,1854,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,240,1967,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,260,2024,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,300,2031,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,350,2032,2032
+24,rest-conv,29,1,10000,5.625,15.9,hidden erase: bits at 1,430,2032,2032
+24,rest-conv,29,1,10000,5.625,15.9,write-back: bits at 1,515,2032,2032
+24,rest-conv,29,1,10000,5.625,15.9,write-back: bits at 1,525,1359,2032
+24,rest-conv,29,1,10000,5.625,15.9,write-back: bits at 1,535,0,2032
+24,rest-conv,29,1,10000,5.625,15.9,write-back: bits at 1,550,0,2032
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,440,18,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,455,209,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,470,808,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,485,1369,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,500,1736,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,520,1975,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,540,2024,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,570,2044,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,620,2048,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,700,2048,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,900,2048,2048
+24,rest-conv,29,1,10000,5.625,15.9,erase command: bits at 1,1500,2048,2048
+24,rest-conv,29,1,10000,5.625,15.9,overwrite AA by 55: wrong,,0,2048
+24,rest-conv,29,1,10000,5.625,15.9,overwrite 55 by AA: wrong,,0,2048
+24,rest-conv,29,1,10000,5.625,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+24,rest-conv,29,1,10000,5.625,15.9,after erase and write: wrong in 500 slow reads,,0,2048
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,160,16,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,170,115,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,180,404,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,190,855,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,200,1286,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,210,1613,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,225,1879,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,240,1973,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,260,2011,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,300,2031,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,350,2032,2032
+26,rest-append,23,0,0,0.0058,19.2,hidden erase: bits at 1,430,2032,2032
+26,rest-append,23,0,0,0.0058,19.2,write-back: bits at 1,515,2032,2032
+26,rest-append,23,0,0,0.0058,19.2,write-back: bits at 1,525,1728,2032
+26,rest-append,23,0,0,0.0058,19.2,write-back: bits at 1,535,1,2032
+26,rest-append,23,0,0,0.0058,19.2,write-back: bits at 1,550,0,2032
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,440,8,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,455,176,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,470,786,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,485,1394,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,500,1746,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,520,1976,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,540,2025,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,570,2044,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,620,2048,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,700,2048,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,900,2048,2048
+26,rest-append,23,0,0,0.0058,19.2,erase command: bits at 1,1500,2048,2048
+26,rest-append,23,0,0,0.0058,19.2,overwrite AA by 55: wrong,,0,2048
+26,rest-append,23,0,0,0.0058,19.2,overwrite 55 by AA: wrong,,0,2048
+26,rest-append,23,0,0,0.0058,19.2,after overwriting: wrong in 500 slow reads,,0,2048
+26,rest-append,23,0,0,0.0058,19.2,after erase and write: wrong in 500 slow reads,,0,2048
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,160,8,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,170,57,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,180,253,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,190,631,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,200,1085,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,210,1376,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,225,1760,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,240,1934,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,260,1997,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,300,2030,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,350,2032,2032
+26,rest-append,23,1,10000,5.6253,15.9,hidden erase: bits at 1,430,2032,2032
+26,rest-append,23,1,10000,5.6253,15.9,write-back: bits at 1,515,2032,2032
+26,rest-append,23,1,10000,5.6253,15.9,write-back: bits at 1,525,1341,2032
+26,rest-append,23,1,10000,5.6253,15.9,write-back: bits at 1,535,0,2032
+26,rest-append,23,1,10000,5.6253,15.9,write-back: bits at 1,550,0,2032
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,440,6,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,455,118,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,470,637,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,485,1238,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,500,1660,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,520,1924,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,540,2022,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,570,2042,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,620,2048,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,700,2048,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,900,2048,2048
+26,rest-append,23,1,10000,5.6253,15.9,erase command: bits at 1,1500,2048,2048
+26,rest-append,23,1,10000,5.6253,15.9,overwrite AA by 55: wrong,,0,2048
+26,rest-append,23,1,10000,5.6253,15.9,overwrite 55 by AA: wrong,,0,2048
+26,rest-append,23,1,10000,5.6253,15.9,after overwriting: wrong in 500 slow reads,,0,2048
+26,rest-append,23,1,10000,5.6253,15.9,after erase and write: wrong in 500 slow reads,,0,2048
